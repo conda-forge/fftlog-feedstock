@@ -11,9 +11,7 @@ source:
 
 build:
   number: 2
-  script:
-    - {{ PYTHON }} -m pip install . -vv  # [unix]
-    - {{ PYTHON }} -m pip install . -vv --global-option=build_ext --global-option --compiler=mingw32  # [win]
+  script: {{ PYTHON }} -m pip install . -vv
 
 requirements:
   build:
